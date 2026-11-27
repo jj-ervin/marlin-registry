@@ -1,6 +1,6 @@
 # AGENTS.md — Cross-agent bootstrap
 
-Read [`governance-commons/passes/dev-accord/DEV-ACCORD.03.md`](governance-commons/passes/dev-accord/DEV-ACCORD.03.md) before taking any action. That file is the canonical agent onboarding protocol for this portfolio — reading order, portfolio rules, ecosystem overview, and planning doc roles.
+For work explicitly adopting Governance Commons, read [`governance-commons/passes/dev-accord/DEV-ACCORD.03.md`](../governance-commons/passes/dev-accord/DEV-ACCORD.03.md) before making conformance claims or changing GC-governed material. Ordinary development follows this repository's instructions.
 
 This file is the GC cross-agent bootstrap. Some runtimes auto-discover it; others need a host, adapter, or explicit instruction to read it. Any agent claiming GC conformance must read it before acting. All governance lives in `governance-commons/`.
 
