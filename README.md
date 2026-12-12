@@ -1,3 +1,9 @@
+# Marlin Registry
+
+This repository contains the Marlin package registry (`index.yaml`, `manifests/`, and submission validation). It also retains an older DCP template shell and its documentation below. The portable DCP source is maintained separately in the `dotdcp` repository; do not treat this checkout as the active `C:\dev\.dcp` instance.
+
+## Inherited DCP documentation
+
 # DevX Control Plane (DCP)
 
 > A local AI-augmented portfolio control plane for multi-repo development.
